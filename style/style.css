@@ -1,0 +1,61 @@
+nav a {
+    text-decoration: none;
+    color: white;
+    /* backgrou; */
+    
+}
+.Am {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: dimgray;
+    padding-top: 5px;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;  
+    border-radius: 10px; 
+    p
+    
+}
+nav a:hover {
+color: blue;
+}
+.Tc {
+    color:white;
+    margin-top:;
+}
+h1 {
+    background-color: dimgrey;
+    border: 50px;
+    /* border-radius: ; */
+}
+footer {
+    justify-content: center;
+    background-color: dimgray;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    align-items: center;
+}
+footer :hover {
+    color: black;
+}
+.C span {
+    justify-content: center;
+}
+p {
+    justify-content: center;
+    
+}
+.A {
+border: 20px solid dimgray;
+background-color: dimgray;
+border-radius: 10px;
+color: white;
+}
+h4 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+body {
+    background-color: darkgray  ;
+}
